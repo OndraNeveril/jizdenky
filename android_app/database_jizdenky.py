@@ -3,11 +3,11 @@ from pathlib import Path
 from kivy.app import App
 
 
-SEED_PATH = Path(__file__).parent / "data" / "seed.sql"
+SEED_PATH = Path(__file__).parent / "data" / "jizdenky_seed.sql"
 
 
 def get_db_path():
-    return Path(App.get_running_app().user_data_dir) / "database.db"
+    return Path(App.get_running_app().user_data_dir) / "jizdenky_database.db"
 
 
 def get_connection():
