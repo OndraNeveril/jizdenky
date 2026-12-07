@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk
-import database
+import database_jizdenky as database
 import gui_jizdenky
 import gui_vyhledavac
 

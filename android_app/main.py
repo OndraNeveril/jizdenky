@@ -5,7 +5,8 @@ from kivy.uix.boxlayout import BoxLayout
 from kivy.uix.button import Button
 from kivy.uix.screenmanager import ScreenManager, NoTransition
 
-import database
+import database_jizdenky as database
+from kalendar import KalendarScreen
 from jizdenky import JizdenkyScreen
 from vyhledavac import VyhledavacScreen
 
@@ -33,6 +34,10 @@ class JizdenkyApp(App):
         )
 
         self.obrazovky.add_widget(
+            KalendarScreen(name="kalendář")
+        )
+
+        self.obrazovky.add_widget(
             VyhledavacScreen(name="vyhledavac")
         )
 
@@ -43,6 +48,16 @@ class JizdenkyApp(App):
             size_hint_y=None,
             height=dp(60),
             spacing=dp(1)
+        )
+
+        navigace.add_widget(
+            Button(
+                text="Kalendář",
+                font_size=sp(16),
+                background_normal="",
+                background_color=BARVA_TLACITKA,
+                on_release=lambda instance: self.prepnout("kalendář")
+            )
         )
 
         navigace.add_widget(

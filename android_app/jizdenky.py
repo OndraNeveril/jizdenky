@@ -9,7 +9,7 @@ from kivy.uix.spinner import Spinner
 from kivy.uix.popup import Popup
 from datetime import datetime
 
-import database
+import database_jizdenky as database
 
 BARVA_TEXTU = (0, 0, 0, 1)
 BARVA_TEXTU2 = (0.9, 0.9, 0.9, 1)

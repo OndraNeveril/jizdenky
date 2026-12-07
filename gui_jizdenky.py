@@ -8,7 +8,7 @@ import sys
 import shutil
 from tkinter import filedialog, messagebox
 
-import database
+import database_jizdenky as database
 
 def start(root):
     home = ttk.Frame(root, padding=10, style='Jizd.TFrame')

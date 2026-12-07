@@ -3,7 +3,7 @@ from tkinter import ttk, messagebox
 from datetime import date, datetime
 from tkcalendar import DateEntry
 
-import database
+import database_vyhledavac as db_vyhl
 
 def start(root):
     home = ttk.Frame(root, padding=10, style='Vyhl.TFrame')
